@@ -1,0 +1,52 @@
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#718873"
+backgroundColor = "#F5F6F0"
+secondaryBackgroundColor = "#DDE5D5"
+textColor = "#354638"
+linkColor = "#556E57"
+borderColor = "#C8D3BC"
+codeBackgroundColor = "#EDF1E7"
+codeTextColor = "#2B3A2E"
+dataframeBorderColor = "#C8D3BC"
+dataframeHeaderBackgroundColor = "#DDE5D5"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+linkUnderline = false
+
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "0.875rem"
+
+# Semantic status colors tuned to harmonize with Sage Green
+redColor = "#B84A4A"
+orangeColor = "#C27D38"
+yellowColor = "#B69121"
+greenColor = "#5A7D5C"
+blueColor = "#4A7C8C"
+grayColor = "#6B7B6E"
+
+# Categorical & sequential palettes anchored in Sage Green
+chartCategoricalColors = ["#718873", "#A3B18A", "#4F6652", "#8FA68E", "#C27D38", "#B84A4A", "#5B7B8C"]
+chartSequentialColors = ["#F5F6F0", "#E7ECE0", "#DDE5D5", "#CBD7BF", "#B7C6A7", "#A3B18A", "#8CA080", "#718873", "#546B56", "#354638"]
+
+[theme.sidebar]
+backgroundColor = "#DDE5D5"
+secondaryBackgroundColor = "#EDF1E7"
+codeBackgroundColor = "#EDF1E7"
+textColor = "#354638"
+primaryColor = "#718873"
+borderColor = "#C2CEB5"
+linkColor = "#4C634E"
